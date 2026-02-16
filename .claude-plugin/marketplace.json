@@ -23,6 +23,34 @@
       "license": "MIT",
       "keywords": ["legal", "argentina", "saij", "jurisprudencia"],
       "category": "legal"
+    },
+    {
+      "name": "juscaba",
+      "source": "./juscaba",
+      "description": "MCP server for JusCABA — search cases, read proceedings, list parties, and download PDFs from Buenos Aires City courts",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hernán Carlos Caravario"
+      },
+      "homepage": "https://github.com/hernan-cc/juscaba-mcp",
+      "repository": "https://github.com/hernan-cc/juscaba-mcp",
+      "license": "MIT",
+      "keywords": ["legal", "argentina", "juscaba", "caba", "mcp", "judicial"],
+      "category": "legal"
+    },
+    {
+      "name": "judicial-recon",
+      "source": "./judicial-recon",
+      "description": "Interactive skill to explore and map any judicial portal with AI + browser. Discovers hidden APIs and generates viability reports.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Hernán Carlos Caravario"
+      },
+      "homepage": "https://github.com/hernan-cc/judicial-recon",
+      "repository": "https://github.com/hernan-cc/judicial-recon",
+      "license": "MIT",
+      "keywords": ["legal", "argentina", "judicial", "scraping", "api-discovery", "playwright"],
+      "category": "legal"
     }
   ]
 }

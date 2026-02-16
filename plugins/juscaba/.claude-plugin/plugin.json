@@ -1,0 +1,11 @@
+{
+  "name": "juscaba",
+  "description": "MCP server for JusCABA — search cases, read proceedings, list parties, and download PDFs from Buenos Aires City courts",
+  "version": "0.1.0",
+  "mcpServers": {
+    "juscaba": {
+      "command": "uvx",
+      "args": ["juscaba-mcp"]
+    }
+  }
+}
