@@ -51,6 +51,20 @@
       "license": "MIT",
       "keywords": ["legal", "argentina", "judicial", "scraping", "api-discovery", "playwright"],
       "category": "legal"
+    },
+    {
+      "name": "juba",
+      "source": "./juba",
+      "description": "Search Buenos Aires Province court rulings (JUBA): summaries, full text, legal topics",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hernán Carlos Caravario"
+      },
+      "homepage": "https://github.com/hernan-cc/juba-mcp",
+      "repository": "https://github.com/hernan-cc/juba-mcp",
+      "license": "MIT",
+      "keywords": ["legal", "argentina", "juba", "jurisprudencia", "buenos-aires"],
+      "category": "legal"
     }
   ]
 }
