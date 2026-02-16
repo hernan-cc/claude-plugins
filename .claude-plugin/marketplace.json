@@ -1,0 +1,28 @@
+{
+  "name": "hernan-cc",
+  "owner": {
+    "name": "Hernán Carlos Caravario",
+    "email": "hernan@caravario.ar"
+  },
+  "metadata": {
+    "description": "Legal AI tools for Argentine lawyers",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "saij",
+      "source": "./saij",
+      "description": "Search Argentine legal databases (SAIJ): court decisions, legislation, summaries, doctrine",
+      "version": "0.1.1",
+      "author": {
+        "name": "Hernán Carlos Caravario"
+      },
+      "homepage": "https://github.com/hernan-cc/saij-mcp",
+      "repository": "https://github.com/hernan-cc/saij-mcp",
+      "license": "MIT",
+      "keywords": ["legal", "argentina", "saij", "jurisprudencia"],
+      "category": "legal"
+    }
+  ]
+}
