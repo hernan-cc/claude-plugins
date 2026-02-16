@@ -10,7 +10,7 @@
     {
       "name": "saij",
       "source": "./saij",
-      "description": "Search Argentine legal databases (SAIJ): court decisions, legislation, summaries, doctrine",
+      "description": "Argentine legal research MCP server for SAIJ (Sistema Argentino de Información Jurídica). Search court decisions, federal and provincial legislation, legal summaries, and doctrine. Find precedents by topic, court, date, or full-text query across Argentina's official legal database.",
       "version": "0.1.1",
       "author": {
         "name": "Hernán Carlos Caravario"
@@ -18,13 +18,13 @@
       "homepage": "https://github.com/hernan-cc/saij-mcp",
       "repository": "https://github.com/hernan-cc/saij-mcp",
       "license": "MIT",
-      "keywords": ["legal", "argentina", "saij", "jurisprudencia"],
+      "keywords": ["legal", "argentina", "saij", "jurisprudencia", "legislation", "court-decisions", "legal-research"],
       "category": "legal"
     },
     {
       "name": "juscaba",
       "source": "./juscaba",
-      "description": "MCP server for JusCABA — search cases, read proceedings, list parties, and download PDFs from Buenos Aires City courts",
+      "description": "Buenos Aires City courts MCP server for JusCABA. Search cases by party name or case number, read court proceedings and filings, list parties involved, and download judicial documents as PDFs. Access the full public docket of CABA's judicial system.",
       "version": "0.1.0",
       "author": {
         "name": "Hernán Carlos Caravario"
@@ -32,13 +32,13 @@
       "homepage": "https://github.com/hernan-cc/juscaba-mcp",
       "repository": "https://github.com/hernan-cc/juscaba-mcp",
       "license": "MIT",
-      "keywords": ["legal", "argentina", "juscaba", "caba", "mcp", "judicial"],
+      "keywords": ["legal", "argentina", "juscaba", "caba", "buenos-aires-city", "judicial", "case-search", "court-filings"],
       "category": "legal"
     },
     {
       "name": "judicial-recon",
       "source": "./judicial-recon",
-      "description": "Interactive skill to explore and map any judicial portal with AI + browser. Discovers hidden APIs and generates viability reports.",
+      "description": "Reconnaissance skill for exploring unknown judicial portals with AI and browser automation. Maps available data, discovers hidden APIs behind court websites, identifies authentication requirements, and generates structured viability reports for building scrapers or MCP servers.",
       "version": "1.0.0",
       "author": {
         "name": "Hernán Carlos Caravario"
@@ -46,13 +46,13 @@
       "homepage": "https://github.com/hernan-cc/judicial-recon",
       "repository": "https://github.com/hernan-cc/judicial-recon",
       "license": "MIT",
-      "keywords": ["legal", "argentina", "judicial", "scraping", "api-discovery", "playwright"],
+      "keywords": ["legal", "argentina", "judicial", "scraping", "api-discovery", "playwright", "reverse-engineering"],
       "category": "legal"
     },
     {
       "name": "juba",
       "source": "./juba",
-      "description": "Search Buenos Aires Province court rulings (JUBA): summaries, full text, legal topics",
+      "description": "Buenos Aires Province jurisprudence MCP server for JUBA. Search court rulings from Buenos Aires provincial courts by keyword, legal topic, court, or date. Retrieve case summaries, full-text decisions, and metadata for legal research across the largest Argentine province.",
       "version": "0.1.0",
       "author": {
         "name": "Hernán Carlos Caravario"
@@ -60,13 +60,13 @@
       "homepage": "https://github.com/hernan-cc/juba-mcp",
       "repository": "https://github.com/hernan-cc/juba-mcp",
       "license": "MIT",
-      "keywords": ["legal", "argentina", "juba", "jurisprudencia", "buenos-aires"],
+      "keywords": ["legal", "argentina", "juba", "jurisprudencia", "buenos-aires-province", "court-rulings", "legal-research"],
       "category": "legal"
     },
     {
       "name": "csjn",
       "source": "./csjn",
-      "description": "Search Argentine Supreme Court sumarios: legal topics, case analysis, metadata",
+      "description": "Argentine Supreme Court MCP server for CSJN (Corte Suprema de Justicia de la Nación). Search case summaries by legal topic, retrieve full-text decisions, and access metadata from Argentina's highest court. Essential for constitutional law research and finding binding precedents.",
       "version": "0.1.0",
       "author": {
         "name": "Hernán Carlos Caravario"
@@ -74,7 +74,7 @@
       "homepage": "https://github.com/hernan-cc/csjn-mcp",
       "repository": "https://github.com/hernan-cc/csjn-mcp",
       "license": "MIT",
-      "keywords": ["legal", "argentina", "csjn", "corte-suprema", "jurisprudencia"],
+      "keywords": ["legal", "argentina", "csjn", "corte-suprema", "supreme-court", "jurisprudencia", "constitutional-law"],
       "category": "legal"
     }
   ]

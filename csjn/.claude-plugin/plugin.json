@@ -1,6 +1,6 @@
 {
   "name": "csjn",
-  "description": "Search Argentine Supreme Court sumarios: legal topics, case analysis, metadata",
+  "description": "Argentine Supreme Court MCP server for CSJN (Corte Suprema de Justicia de la Nación). Search case summaries by legal topic, retrieve full-text decisions, and access metadata from Argentina's highest court. Essential for constitutional law research and finding binding precedents.",
   "author": {
     "name": "Hernán Carlos Caravario"
   }
