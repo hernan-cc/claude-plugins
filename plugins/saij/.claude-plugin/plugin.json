@@ -1,11 +1,7 @@
 {
   "name": "saij",
   "description": "Search Argentine legal databases (SAIJ): court decisions, legislation, summaries, doctrine",
-  "version": "0.1.1",
-  "mcpServers": {
-    "saij": {
-      "command": "uvx",
-      "args": ["saij-mcp"]
-    }
+  "author": {
+    "name": "Hernán Carlos Caravario"
   }
 }

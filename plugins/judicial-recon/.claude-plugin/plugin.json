@@ -1,5 +1,7 @@
 {
   "name": "judicial-recon",
   "description": "Interactive skill to explore and map any judicial portal with AI + browser. Discovers hidden APIs, maps available data, generates viability reports.",
-  "version": "1.0.0"
+  "author": {
+    "name": "Hernán Carlos Caravario"
+  }
 }

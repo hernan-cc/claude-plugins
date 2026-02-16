@@ -1,11 +1,7 @@
 {
   "name": "juba",
   "description": "Search Buenos Aires Province court rulings (JUBA): summaries, full text, legal topics",
-  "version": "0.1.0",
-  "mcpServers": {
-    "juba": {
-      "command": "uvx",
-      "args": ["juba-mcp"]
-    }
+  "author": {
+    "name": "Hernán Carlos Caravario"
   }
 }

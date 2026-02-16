@@ -1,18 +1,15 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "hernan-cc",
+  "description": "Legal AI tools for Argentine lawyers",
   "owner": {
     "name": "Hernán Carlos Caravario",
     "email": "hernan@caravario.ar"
   },
-  "metadata": {
-    "description": "Legal AI tools for Argentine lawyers",
-    "version": "1.0.0",
-    "pluginRoot": "./plugins"
-  },
   "plugins": [
     {
       "name": "saij",
-      "source": "./saij",
+      "source": "./plugins/saij",
       "description": "Search Argentine legal databases (SAIJ): court decisions, legislation, summaries, doctrine",
       "version": "0.1.1",
       "author": {
@@ -26,7 +23,7 @@
     },
     {
       "name": "juscaba",
-      "source": "./juscaba",
+      "source": "./plugins/juscaba",
       "description": "MCP server for JusCABA — search cases, read proceedings, list parties, and download PDFs from Buenos Aires City courts",
       "version": "0.1.0",
       "author": {
@@ -40,7 +37,7 @@
     },
     {
       "name": "judicial-recon",
-      "source": "./judicial-recon",
+      "source": "./plugins/judicial-recon",
       "description": "Interactive skill to explore and map any judicial portal with AI + browser. Discovers hidden APIs and generates viability reports.",
       "version": "1.0.0",
       "author": {
@@ -54,7 +51,7 @@
     },
     {
       "name": "juba",
-      "source": "./juba",
+      "source": "./plugins/juba",
       "description": "Search Buenos Aires Province court rulings (JUBA): summaries, full text, legal topics",
       "version": "0.1.0",
       "author": {

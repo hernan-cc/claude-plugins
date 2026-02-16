@@ -1,0 +1,6 @@
+{
+  "saij": {
+    "command": "uvx",
+    "args": ["saij-mcp"]
+  }
+}

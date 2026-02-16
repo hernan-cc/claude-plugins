@@ -1,0 +1,6 @@
+{
+  "juba": {
+    "command": "uvx",
+    "args": ["juba-mcp"]
+  }
+}
