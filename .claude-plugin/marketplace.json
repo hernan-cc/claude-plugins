@@ -62,6 +62,20 @@
       "license": "MIT",
       "keywords": ["legal", "argentina", "juba", "jurisprudencia", "buenos-aires"],
       "category": "legal"
+    },
+    {
+      "name": "csjn",
+      "source": "./csjn",
+      "description": "Search Argentine Supreme Court sumarios: legal topics, case analysis, metadata",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hernán Carlos Caravario"
+      },
+      "homepage": "https://github.com/hernan-cc/csjn-mcp",
+      "repository": "https://github.com/hernan-cc/csjn-mcp",
+      "license": "MIT",
+      "keywords": ["legal", "argentina", "csjn", "corte-suprema", "jurisprudencia"],
+      "category": "legal"
     }
   ]
 }
