@@ -65,7 +65,7 @@
     },
     {
       "name": "csjn",
-      "source": "./csjn",
+      "source": "./plugins/csjn",
       "description": "Search Argentine Supreme Court sumarios: legal topics, case analysis, metadata",
       "version": "0.1.0",
       "author": {
