@@ -1,11 +1,7 @@
 {
   "name": "csjn",
   "description": "Search Argentine Supreme Court sumarios: legal topics, case analysis, metadata",
-  "version": "0.1.0",
-  "mcpServers": {
-    "csjn": {
-      "command": "uvx",
-      "args": ["csjn-mcp"]
-    }
+  "author": {
+    "name": "Hernán Carlos Caravario"
   }
 }

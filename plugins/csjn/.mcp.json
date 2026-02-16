@@ -1,0 +1,6 @@
+{
+  "csjn": {
+    "command": "uvx",
+    "args": ["csjn-mcp"]
+  }
+}
