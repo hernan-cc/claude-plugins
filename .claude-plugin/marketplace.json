@@ -11,7 +11,7 @@
       "name": "saij",
       "source": "./saij",
       "description": "Argentine legal research MCP server for SAIJ (Sistema Argentino de Información Jurídica). Search court decisions, federal and provincial legislation, legal summaries, and doctrine. Find precedents by topic, court, date, or full-text query across Argentina's official legal database.",
-      "version": "0.1.1",
+      "version": "0.3.0",
       "author": {
         "name": "Hernán Carlos Caravario"
       },
@@ -25,7 +25,7 @@
       "name": "juscaba",
       "source": "./juscaba",
       "description": "Buenos Aires City courts MCP server for JusCABA. Search cases by party name or case number, read court proceedings and filings, list parties involved, and download judicial documents as PDFs. Access the full public docket of CABA's judicial system.",
-      "version": "0.1.0",
+      "version": "0.3.1",
       "author": {
         "name": "Hernán Carlos Caravario"
       },
@@ -53,7 +53,7 @@
       "name": "juba",
       "source": "./juba",
       "description": "Buenos Aires Province jurisprudence MCP server for JUBA. Search court rulings from Buenos Aires provincial courts by keyword, legal topic, court, or date. Retrieve case summaries, full-text decisions, and metadata for legal research across the largest Argentine province.",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "author": {
         "name": "Hernán Carlos Caravario"
       },
@@ -67,7 +67,7 @@
       "name": "csjn",
       "source": "./csjn",
       "description": "Argentine Supreme Court MCP server for CSJN (Corte Suprema de Justicia de la Nación). Search case summaries by legal topic, retrieve full-text decisions, and access metadata from Argentina's highest court. Essential for constitutional law research and finding binding precedents.",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "author": {
         "name": "Hernán Carlos Caravario"
       },

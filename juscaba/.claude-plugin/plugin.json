@@ -1,7 +1,14 @@
 {
   "name": "juscaba",
-  "description": "Buenos Aires City courts MCP server for JusCABA. Search cases by party name or case number, read court proceedings and filings, list parties involved, and download judicial documents as PDFs. Access the full public docket of CABA's judicial system.",
+  "description": "Buenos Aires City courts MCP server for JusCABA. Search cases, proceedings, parties, and download PDFs.",
+  "version": "0.3.1",
   "author": {
     "name": "Hernán Carlos Caravario"
+  },
+  "mcpServers": {
+    "juscaba": {
+      "command": "uvx",
+      "args": ["juscaba-mcp"]
+    }
   }
 }

@@ -1,7 +1,14 @@
 {
   "name": "juba",
-  "description": "Buenos Aires Province jurisprudence MCP server for JUBA. Search court rulings from Buenos Aires provincial courts by keyword, legal topic, court, or date. Retrieve case summaries, full-text decisions, and metadata for legal research across the largest Argentine province.",
+  "description": "Buenos Aires Province jurisprudence MCP server for JUBA. Search court rulings by keyword, topic, or date.",
+  "version": "0.3.0",
   "author": {
     "name": "Hernán Carlos Caravario"
+  },
+  "mcpServers": {
+    "juba": {
+      "command": "uvx",
+      "args": ["juba-mcp"]
+    }
   }
 }
